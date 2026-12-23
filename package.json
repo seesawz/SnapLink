@@ -1,5 +1,6 @@
 {
   "name": "snaplink",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "0.1.0",
   "private": true,
   "scripts": {
