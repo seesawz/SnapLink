@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # SnapLink — 阅后即焚链接分享
 
 私密链接分享平台：输入文本生成一次性链接，支持**最大查看次数**与**过期时间**，到期或达到次数后内容自动销毁，数据不可恢复。
